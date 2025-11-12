@@ -19,3 +19,7 @@ dj_test/
 # Trivia site
 .env
 staticfiles/
+
+.venv/
+
+.vscode/
